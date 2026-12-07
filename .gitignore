@@ -8,3 +8,6 @@ coverage/
 
 
 .npm-cache
+.vercel
+.env*
+!.env.example
