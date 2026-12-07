@@ -9,6 +9,7 @@
     "start": "next start",
     "lint": "eslint .",
     "test": "vitest run",
+    "format": "prettier --write \"src/**/*.{ts,tsx}\" \"tests/**/*.ts\" \"scripts/**/*.ts\"",
     "verify:data": "node --experimental-strip-types scripts/verificar-metricas.ts",
     "verify:agent": "node --experimental-strip-types scripts/verificar-agente.ts"
   },
@@ -24,6 +25,7 @@
     "@types/react-dom": "^19.0.0",
     "eslint": "^9.0.0",
     "eslint-config-next": "16.5.0",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.1.17",
     "typescript": "^5.7.0",
     "vitest": "^3.2.7"
